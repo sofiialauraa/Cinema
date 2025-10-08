@@ -1,14 +1,60 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cinema</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gravitas+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
     <header>
-        <h1>Cinema</h1>
+        <!-- ul é container da lista nao ordenada -->
+        <ul>
+            <!-- li - item da lista -->
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Filmes</a></li>
+            <li><a href="#">Contato</a></li>
+        </ul>
     </header>
-    
+    <header>
+        <h1 class="titulo"> Cinema </h1>
+    </header>
+    <main>
+
+        <!-- Conteúdo principal da página
+        Card = Foto, título e botão   -->
+        <section class="banner"></section>
+        <div class="filmes">
+            <div class="card">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbPuXqyOAO4OngIaDVJRfzLflH1ti6BE6SITQS6HXMl4eEEmazl77GOoOZubFG5Geko8PXWcuTMXEqZpEHzWPnZbX-pd9d0ykGHltwOVhMgC1J28heuuxgVIeX-aPGumf767EQf6Wiof6o3XPJB7KqhcSG-0DHkOKOjo7ym2vQV8IlOqp46oG5qBhP3bSt/s1350/Gma6cK-XIAAgL1V.jpeg"
+                    alt="Imagem do filme Lilo e stitch">
+                <h2>Lilo e Stitch</h2>
+                <button>Compre seu ingresso</button>
+            </div>
+            <div class="card">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.RNlgLvrOz7kisHQuTb3kjQHaLH?rs=1&pid=ImgDetMain&o=7&rm=3"
+                    alt="Imagem do filme Mulher Maravilha">
+                <h2>Mulher Maravilha</h2>
+                <button>Compre seu ingresso</button>
+            </div>
+
+            <div class="card">
+                <!-- div -> dividir -->
+                <img src="https://th.bing.com/th/id/R.c06ac0505687d3b656e2b2ec8425c12b?rik=nxukBSAoEBNsmQ&riu=http%3a%2f%2f2.bp.blogspot.com%2f-4NvUfi7MsQE%2fVZBI_6uf5XI%2fAAAAAAAAFQY%2fkMonDU2qD8A%2fs1600%2fdivertida-mente-poster-quartel-camundongo.jpg&ehk=sRHD7mZ5S5Bx7mA35RUX%2bvcAT1GIGgaSC18S97lPvfM%3d&risl=&pid=ImgRaw&r=0"
+                    alt="Imagem do Filme Divertidamente">
+                <h2>Divertidamente</h2>
+                <button>Compre seu ingresso</button>
+            </div>
+        </div>
+    </main>
+
 </body>
+
 </html>

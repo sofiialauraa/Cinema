@@ -1,0 +1,86 @@
+//seletor {propriedade:valor;}
+//comentário de uma linha;
+// * é o seletor local
+// padding é o espaçamento das tags
+// box-sizing ele faz o cálculo correto dos tamanhos dos elementos
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+body {
+   // font-family - define a fonte que será usada no texto
+  font-family: "Montserrat", sans-serif;
+.filmes {
+  display : flex;
+}
+}
+.card {
+  width: 50vw;
+  background-color: gray;
+  
+}
+  //cor - o nome da cor (inglês), rgb e o hexadecimal
+  // rgb ()
+  // os valores do rgb vão de 0 a 255
+  // hexademicial - um sistema de numeração seguido do #
+header {
+  background-color: gray;
+  text-align: center;
+  // alinhamento 
+  ul {
+    display: flex;
+    // alinha os itens na horizontal
+    list-style: none;
+    //remove os marcadores da lista
+  
+    //propriedade que ajusta no eixo horizontal (eixo da largura)
+    justify-content: space-around;
+    //alinha os itens dentro do container;
+    padding: 20px;
+  }
+  h1 {
+        color: #f8f9fa;
+        font-family: "Gravitas One", serif;
+        font-size: 3rem;
+    }
+}
+main {
+  background-color: #f8f9fa;
+    .banner{
+       background-image: url("https://berkutschi.com/assets/morgenstern2-8e428aacc0b914f60957e6714e640d82efc7cdc9b276c90ce27c53be9039bedc.jpg");
+       height: 40vh;
+    //    define o tamanho da imagem de fundo
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+}
+a{
+  text-decoration: none;;
+  color: white;
+  padding: 5px;
+}
+
+img {
+  width: 150px;
+}
+h2{
+        font-weight: 400;
+    }
+// .class - seletor
+.titulo {
+  color: white;
+}
+// #id - seletor
+#btn1 {
+ background-color:rgb(87, 84, 84),
+}
+//px é fixo (não muda)
+    
+
+    

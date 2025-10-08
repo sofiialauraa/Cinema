@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+}
+body .filmes {
+  display: flex;
+}
+
+.card {
+  width: 50vw;
+  background-color: gray;
+}
+
+header {
+  background-color: gray;
+  text-align: center;
+}
+header ul {
+  display: flex;
+  list-style: none;
+  justify-content: space-around;
+  padding: 20px;
+}
+header h1 {
+  color: #f8f9fa;
+  font-family: "Gravitas One", serif;
+  font-size: 3rem;
+}
+
+main {
+  background-color: #f8f9fa;
+}
+main .banner {
+  background-image: url("https://berkutschi.com/assets/morgenstern2-8e428aacc0b914f60957e6714e640d82efc7cdc9b276c90ce27c53be9039bedc.jpg");
+  height: 40vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+  padding: 5px;
+}
+
+img {
+  width: 150px;
+}
+
+h2 {
+  font-weight: 400;
+}
+
+.titulo {
+  color: white;
+}
+
+#btn1 {
+  background-color: rgb(87, 84, 84);
+}/*# sourceMappingURL=style.css.map */
